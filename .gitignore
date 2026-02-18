@@ -1,0 +1,4 @@
+fcm-server/serviceAccountKey.json
+serviceAccountKey.json
+*.json
+.env
